@@ -1,6 +1,7 @@
 Basic List of questions:
 
 1)What is the difference between JDK,JRE,JVM?
+
 http://stackoverflow.com/questions/11547458/what-is-the-difference-between-jvm-jdk-jre-openjdk
 
 2)Explain JVM architecture
