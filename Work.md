@@ -9,7 +9,11 @@ To copy the state of the object.
 
 By default, shallow cloning is field by field
 If the class contains only primitive members, returned object is independent of original object
-If the class contains class members, class member should support cloning
+If the class contains class members, only object references are copied, hence cloned object and original object are not independent of each other.
+
+In this case, class member should support cloning
+If it is not supporting cloning,new member object should be created, all attributes from original object should be copied to new object and this object should be used for setting.
+
 
 To support cloning,a class should implement cloneable interface and override clone method
 
