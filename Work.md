@@ -15,7 +15,13 @@ In this case, class member should support cloning
 If it is not supporting cloning,new member object should be created, all attributes from original object should be copied to new object and this object should be used for setting.
 
 
-To support cloning,a class should implement cloneable interface and override clone method
+To support cloning,a class should implement cloneable interface and override clone method.
+
+Various ways of cloning
+Copy constructors
+Serialization
+Apache commons
+
 
 
 
