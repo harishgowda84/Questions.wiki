@@ -275,6 +275,10 @@ http://stackoverflow.com/questions/1673841/examples-of-gof-design-patterns-in-ja
 http://www.oodesign.com/proxy-pattern.html
 http://www.journaldev.com/1572/proxy-design-pattern
 
+
+https://stackoverflow.com/questions/6470651/creating-a-memory-leak-with-java?rq=1
+
+
 System design questions:
 
 https://www.hiredintech.com/system-design/
