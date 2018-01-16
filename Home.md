@@ -114,6 +114,8 @@ https://docs.oracle.com/javase/tutorial/java/generics/why.html
 
 https://docs.oracle.com/javase/tutorial/java/generics/nonReifiableVarargsType.html
 
+https://stackoverflow.com/questions/3486689/java-bounded-wildcards-or-bounded-type-parameter
+
 http://docs.oracle.com/javase/7/docs/technotes/guides/language/non-reifiable-varargs.html
 
 
