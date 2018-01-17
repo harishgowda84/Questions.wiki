@@ -14,9 +14,9 @@ http://www.ibm.com/support/knowledgecenter/SSYKE2_7.0.0/com.ibm.java.lnx.70.doc/
 
 4)what is static variable in java?
 
-http://www.guru99.com/java-static-variable-methods.html
-http://www.javatpoint.com/static-keyword-in-java
-http://stackoverflow.com/questions/2671496/java-when-to-use-static-methods
+* http://www.guru99.com/java-static-variable-methods.html
+* http://www.javatpoint.com/static-keyword-in-java
+* http://stackoverflow.com/questions/2671496/java-when-to-use-static-methods
 
 
 http://javarevisited.blogspot.in/2012/03/finalize-method-in-java-tutorial.html
