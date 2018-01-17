@@ -27,12 +27,9 @@ http://stackoverflow.com/questions/40480/is-java-pass-by-reference-or-pass-by-va
 
 6)Method overloading
 
-http://www.javatpoint.com/method-overloading-in-java
-
-http://javarevisited.blogspot.in/2011/12/method-overloading-vs-method-overriding.html#ixzz3TbRYYM5z
-
-
-http://www.java67.com/2015/08/top-10-method-overloading-overriding-interview-questions-answers-java.html
+* http://www.javatpoint.com/method-overloading-in-java
+* http://javarevisited.blogspot.in/2011/12/method-overloading-vs-method-overriding.html#ixzz3TbRYYM5z
+* http://www.java67.com/2015/08/top-10-method-overloading-overriding-interview-questions-answers-java.html
 
 
 7)Constructor
@@ -52,31 +49,23 @@ http://javarevisited.blogspot.in/2012/10/what-is-inheritance-in-java-and-oops-pr
 
 3)Polymorphism:
 
-http://howtodoinjava.com/object-oriented/what-is-polymorphism-in-java/
-
-http://javarevisited.blogspot.in/2011/08/what-is-polymorphism-in-java-example.html
-
-http://stackoverflow.com/questions/1031273/what-is-polymorphism-what-is-it-for-and-how-is-it-used
+* http://howtodoinjava.com/object-oriented/what-is-polymorphism-in-java/
+* http://javarevisited.blogspot.in/2011/08/what-is-polymorphism-in-java-example.html
+* http://stackoverflow.com/questions/1031273/what-is-polymorphism-what-is-it-for-and-how-is-it-used
 
 
 
 11)Abstraction in java
 
-http://stackoverflow.com/questions/11965929/abstraction-vs-encapsulation-in-java
-
-http://javarevisited.blogspot.in/2010/10/abstraction-in-java.html
-
-http://www.tonymarston.co.uk/php-mysql/abstraction.txt
+* http://stackoverflow.com/questions/11965929/abstraction-vs-encapsulation-in-java
+* http://javarevisited.blogspot.in/2010/10/abstraction-in-java.html
+* http://www.tonymarston.co.uk/php-mysql/abstraction.txt
 
 12)Interface vs Abstraction
 
-http://www.javatpoint.com/difference-between-abstract-class-and-interface
-http://stackoverflow.com/questions/479142/when-to-use-an-interface-instead-of-an-abstract-class-and-vice-versa
-
-
-
-
-http://www.tonymarston.co.uk/php-mysql/abstraction.txt
+* http://www.javatpoint.com/difference-between-abstract-class-and-interface
+* http://stackoverflow.com/questions/479142/when-to-use-an-interface-instead-of-an-abstract-class-and-vice-versa
+* http://www.tonymarston.co.uk/php-mysql/abstraction.txt
 
 
 14)Encapsulation:
@@ -85,17 +74,15 @@ http://javarevisited.blogspot.in/2012/03/what-is-encapsulation-in-java-and-oops.
 
 15)Composition
 
-http://www.javaworld.com/article/2076814/core-java/inheritance-versus-composition--which-one-should-you-choose-.html
-http://stackoverflow.com/questions/49002/prefer-composition-over-inheritance?noredirect=1&lq=1
+* http://www.javaworld.com/article/2076814/core-java/inheritance-versus-composition--which-one-should-you-choose-.html
+* http://stackoverflow.com/questions/49002/prefer-composition-over-inheritance?noredirect=1&lq=1
 
 
 16)When to use inheritance and when to use composition
 
-http://javarevisited.blogspot.in/2013/06/why-favor-composition-over-inheritance-java-oops-design.html
-
-http://www.journaldev.com/12086/composition-vs-inheritance
-
-http://stackoverflow.com/questions/734891/aggregation-versus-composition?noredirect=1&lq=1
+* http://javarevisited.blogspot.in/2013/06/why-favor-composition-over-inheritance-java-oops-design.html
+* http://www.journaldev.com/12086/composition-vs-inheritance
+* http://stackoverflow.com/questions/734891/aggregation-versus-composition?noredirect=1&lq=1
 
 16)Design principles in java
 http://javarevisited.blogspot.in/2012/03/10-object-oriented-design-principles.html
@@ -112,13 +99,10 @@ http://stackoverflow.com/questions/70324/java-inner-class-and-static-nested-clas
 
 Generics:
 
-https://docs.oracle.com/javase/tutorial/java/generics/why.html
-
-https://docs.oracle.com/javase/tutorial/java/generics/nonReifiableVarargsType.html
-
-https://stackoverflow.com/questions/3486689/java-bounded-wildcards-or-bounded-type-parameter
-
-http://docs.oracle.com/javase/7/docs/technotes/guides/language/non-reifiable-varargs.html
+* https://docs.oracle.com/javase/tutorial/java/generics/why.html
+* https://docs.oracle.com/javase/tutorial/java/generics/nonReifiableVarargsType.html
+* https://stackoverflow.com/questions/3486689/java-bounded-wildcards-or-bounded-type-parameter
+* http://docs.oracle.com/javase/7/docs/technotes/guides/language/non-reifiable-varargs.html
 
 
 Immutable class:
@@ -128,16 +112,15 @@ http://howtodoinjava.com/core-java/related-concepts/how-to-make-a-java-class-imm
 
 Serialization in java:
 
-http://stackoverflow.com/questions/2232759/what-is-the-purpose-of-serialization-in-java
-
-http://stackoverflow.com/questions/894491/why-and-how-is-serialization-used-in-java-web-applications 
-
-http://stackoverflow.com/questions/285793/what-is-a-serialversionuid-and-why-should-i-use-it
+* http://stackoverflow.com/questions/2232759/what-is-the-purpose-of-serialization-in-java
+* http://stackoverflow.com/questions/894491/why-and-how-is-serialization-used-in-java-web-applications
+* http://stackoverflow.com/questions/285793/what-is-a-serialversionuid-and-why-should-i-use-it
 
 
 18)Final keyword in java
-http://stackoverflow.com/questions/15655012/how-final-keyword-works
-http://javarevisited.blogspot.in/2011/12/final-variable-method-class-java.html
+
+* http://stackoverflow.com/questions/15655012/how-final-keyword-works
+* http://javarevisited.blogspot.in/2011/12/final-variable-method-class-java.html
 
 19)Enums in java
 
