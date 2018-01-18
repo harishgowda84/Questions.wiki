@@ -106,7 +106,17 @@ Generics:
 
 
 Immutable class:
+
 http://howtodoinjava.com/core-java/related-concepts/how-to-make-a-java-class-immutable/
+
+ why class should be made final
+
+https://stackoverflow.com/questions/12306651/why-would-one-declare-an-immutable-class-final-in-java
+
+why fields should be made private
+
+https://stackoverflow.com/questions/28410386/in-immutable-class-why-fields-are-marked-as-private
+
 
 
 
