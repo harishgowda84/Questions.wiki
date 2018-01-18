@@ -22,6 +22,15 @@ Copy constructors
 Serialization
 Apache commons
 
+SErialization
+
+18/1/2018
+
+Immutable class
+Enums
+
+
+
 
 
 
