@@ -136,6 +136,8 @@ Serialization in java:
 
 http://javarevisited.blogspot.in/2011/08/enum-in-java-example-tutorial.html
 
+https://stackoverflow.com/questions/4709175/what-are-enums-and-why-are-they-useful
+
  
 
 
