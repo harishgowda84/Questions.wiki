@@ -360,6 +360,15 @@ http://www.journaldev.com/2969/hibernate-caching-first-level-cache
 
 http://www.journaldev.com/2980/hibernate-ehcache-hibernate-second-level-cache
 
+https://stackoverflow.com/questions/26601032/default-fetch-type-for-one-to-one-many-to-one-and-one-to-many-in-hibernate
+
+https://howtodoinjava.com/hibernate/lazy-loading-in-hibernate/
+
+https://www.mkyong.com/hibernate/hibernate-cascade-example-save-update-delete-and-delete-orphan/
+
+https://howtodoinjava.com/hibernate/hibernate-jpa-cascade-types/
+
+
 http://howtodoinjava.com/hibernate/hibernate-jpa-cascade-types/
 
 
