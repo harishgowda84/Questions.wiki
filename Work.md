@@ -35,6 +35,9 @@ Hibernate cache
 https://www.journaldev.com/2980/hibernate-ehcache-hibernate-second-level-cache
 https://howtodoinjava.com/hibernate/hibernate-ehcache-configuration-tutorial/
 
+HIbernate cascade
+Lazy Loading
+
 
 https://eisapp.persistent.co.in/eis/apps.aspx
  
