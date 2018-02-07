@@ -368,8 +368,7 @@ https://www.mkyong.com/hibernate/hibernate-cascade-example-save-update-delete-an
 
 https://howtodoinjava.com/hibernate/hibernate-jpa-cascade-types/
 
-
-http://howtodoinjava.com/hibernate/hibernate-jpa-cascade-types/
+https://howtodoinjava.com/hibernate/how-to-define-association-mappings-between-hibernate-entities/
 
 
 Spring interview questions:
