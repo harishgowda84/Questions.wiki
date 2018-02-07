@@ -29,6 +29,12 @@ SErialization
 Immutable class
 Enums
 
+7/2/2018
+
+Hibernate cache
+https://www.journaldev.com/2980/hibernate-ehcache-hibernate-second-level-cache
+https://howtodoinjava.com/hibernate/hibernate-ehcache-configuration-tutorial/
+
 
 https://eisapp.persistent.co.in/eis/apps.aspx
  
