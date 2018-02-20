@@ -144,6 +144,10 @@ https://stackoverflow.com/questions/4709175/what-are-enums-and-why-are-they-usef
 20)Exceptions in java
 http://javarevisited.blogspot.in/2011/12/checked-vs-unchecked-exception-in-java.html
 
+https://docs.oracle.com/javase/tutorial/essential/exceptions/runtime.html
+
+https://stackoverflow.com/questions/11589302/why-is-throws-exception-necessary-when-calling-a-function
+
 http://stackoverflow.com/questions/3162760/differences-between-runtime-checked-unchecked-error-exception/27763869#27763869
 
 Garbage collection:
