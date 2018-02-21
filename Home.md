@@ -290,6 +290,10 @@ Thread questions:
 
 http://www.journaldev.com/1162/java-multithreading-concurrency-interview-questions-answers
 
+https://stackoverflow.com/questions/141284/the-difference-between-the-runnable-and-callable-interfaces-in-java?rq=1
+
+https://stackoverflow.com/questions/1036754/difference-between-wait-and-sleep?rq=1
+
 http://stackoverflow.com/questions/17186206/types-of-thread-pools-in-java?rq=1
 
 http://tutorials.jenkov.com/java-concurrency/threadlocal.html
