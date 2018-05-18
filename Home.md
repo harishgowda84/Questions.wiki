@@ -396,7 +396,6 @@ http://javabeat.net/life-cycle-management-of-a-spring-bean/
 
 http://stackoverflow.com/questions/9862127/what-is-the-difference-between-beanpostprocessor-and-init-destroy-method-in-spri
 
-
 http://stackoverflow.com/questions/19414734/understanding-spring-autowired-usage
 
 https://www.mkyong.com/spring/spring-bean-scopes-examples/
