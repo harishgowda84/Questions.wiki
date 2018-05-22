@@ -412,7 +412,7 @@ https://docs.spring.io/spring/docs/current/spring-framework-reference/html/aop.h
 
 http://javabeat.net/spring-mvc-application-context/
 
-
+https://stackoverflow.com/questions/2637864/singleton-design-pattern-vs-singleton-beans-in-spring-container
 
 https://www.tutorialspoint.com/spring/aop_with_spring.htm
 
