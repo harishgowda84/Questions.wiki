@@ -405,7 +405,7 @@ http://howtodoinjava.com/spring/spring-core/spring-beans-autowiring-concepts/
 
 https://howtodoinjava.com/spring/spring-core/how-to-use-spring-component-repository-service-and-controller-annotations/
 
-
+https://stackoverflow.com/questions/15745140/are-spring-objects-thread-safe
 
 http://stackoverflow.com/questions/40042493/what-are-inner-beans-in-spring
 
