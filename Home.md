@@ -407,6 +407,8 @@ https://howtodoinjava.com/spring/spring-core/how-to-use-spring-component-reposit
 
 https://stackoverflow.com/questions/15745140/are-spring-objects-thread-safe
 
+https://stackoverflow.com/questions/4093504/resource-vs-autowired
+
 http://stackoverflow.com/questions/40042493/what-are-inner-beans-in-spring
 
 https://docs.spring.io/spring/docs/current/spring-framework-reference/html/aop.html
