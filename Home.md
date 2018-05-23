@@ -391,6 +391,7 @@ http://stackoverflow.com/questions/3334578/what-is-dependency-injection
 
 https://howtodoinjava.com/spring/spring-core/how-to-create-spring-bean-post-processors/
 
+https://stackoverflow.com/questions/10664182/what-is-the-difference-between-jdk-dynamic-proxy-and-cglib
 
 http://javabeat.net/life-cycle-management-of-a-spring-bean/
 
