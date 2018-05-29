@@ -40,7 +40,24 @@ Lazy Loading
 
 
 https://eisapp.persistent.co.in/eis/apps.aspx
+
+default methods
+
+Used for extending functionality of interfaces without breaking the functionality of implemented classes
+Helps in avoiding utility classes.
+Main reason is to enhance collections api to support lambda expressions
+default method cannot override object methods
+
+static methods
+ it is a part of the interface
+ Implementation classes cannot override static methods
+ Helps in avoiding utility classes
+ Helps in providing security since implementation classes cannot override static methods
  
+Lambdas:
+
+
+
 
 
 
