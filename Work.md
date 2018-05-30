@@ -55,6 +55,24 @@ static methods
  Helps in providing security since implementation classes cannot override static methods
  
 Lambdas:
+  Enables functional programming
+  Readable and concise code, eliminates boiler code
+  Easier to use api's and libraries
+  Enables support for parallel programming.
+
+Functional vs object oriented programming
+  better readable and maintainable code
+  another programming paradigm
+  
+Code in OOP
+  everything is an object
+  All code block are associated with classes and objects
+
+Functions exists in isolation, not associated with any object.
+Function as value
+
+
+
 
 
 
