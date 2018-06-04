@@ -81,16 +81,18 @@ Function as value
 ##  
 
 * Code should meet functional requirements.
-* Code should be readable and maintenable
+* Functionality is implemented in a simple, maintainable, and reusable manner.
+* Code should be readable
 *  Use intention revealing names
-*   Functions should be small and do one thing
+*   Classes/Functions should be small and do one thing
 * Function should not take too many parameters.
 * Code to interface as opposed to implementation
 *   Avoid duplication in the code.
 *   Code formatting is applied
 *   Use exceptions instead of return code
 *   Do not return null
-
+* Write thread-safe code with proper synchronization and use of immutable objects.
+* Use of the new concurrency libraries 
 *   Make class final if not used for inheritance
 *   Minimise accessibility of classes and members
 *   Input to the system should be checked for valid type and range.Write fail-fast code by validating the input parameters.
