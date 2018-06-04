@@ -107,6 +107,7 @@ Function as value
 *   Valid Junit test cases should be written for both positive and negative test cases.
 * Favor using well proven frameworks and libraries as opposed to reinventing the wheel by writing your own.
 * Externalize configuration data in a .properties file. Sensitive information like password must be encrypted.
+* Delete commented/unsed code.
 
 
   
