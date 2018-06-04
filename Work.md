@@ -79,8 +79,13 @@ Function as value
 
 ## Code Review checklist
 ##  
+
+* Code should meet functional requirements.
+* Code should be readable and maintenable
 *  Use intention revealing names
 *   Functions should be small and do one thing
+* Function should not take too many parameters.
+* Code to interface as opposed to implementation
 *   Avoid duplication in the code.
 *   Code formatting is applied
 *   Use exceptions instead of return code
@@ -88,15 +93,18 @@ Function as value
 
 *   Make class final if not used for inheritance
 *   Minimise accessibility of classes and members
-*   Input to the system should be checked for valid type and range
+*   Input to the system should be checked for valid type and range.Write fail-fast code by validating the input parameters.
 *   Release resources in all cases.
-*   Donot log sensitive information(also from exception)
+*   Donot log sensitive information.
+* Don’t let sensitive information like file paths, server names, host names, etc escape via exceptions.
 *   Avoid exposing constructors of sensitive classes.
 *   Avoid creating unnecessary objects
 *   Return empty arrays or collections instead of null
 *   In public classes use getters , not fields.
 *   Use enums instead of fixed constants.
 *   Valid Junit test cases should be written for both positive and negative test cases.
+* Favor using well proven frameworks and libraries as opposed to reinventing the wheel by writing your own.
+* Externalize configuration data in a .properties file. Sensitive information like password must be encrypted.
 
 
   
