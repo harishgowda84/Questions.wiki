@@ -77,25 +77,26 @@ Function as value
 
 
 
-Code Review checklist
-  Use intention revealing names
-  Functions should be small and do one thing
-  Avoid duplication in the code.
-  Code formatting is applied
-  Use exceptions instead of return code
-  Do not return null
+## Code Review checklist
+##  
+*  Use intention revealing names
+*   Functions should be small and do one thing
+*   Avoid duplication in the code.
+*   Code formatting is applied
+*   Use exceptions instead of return code
+*   Do not return null
 
-  Make class final if not used for inheritance
-  Minimise accessibility of classes and members
-  Input to the system should be checked for valid type and range
-  Release resources in all cases.
-  Donot log sensitive information(also from exception)
-  Avoid exposing constructors of sensitive classes.
-  Avoid creating unnecessary objects
-  Return empty arrays or collections instead of null
-  In public classes use getters , not fields.
-  Use enums instead of fixed constants.
-  Valid Junit test cases should be written for both positive and negative test cases.
+*   Make class final if not used for inheritance
+*   Minimise accessibility of classes and members
+*   Input to the system should be checked for valid type and range
+*   Release resources in all cases.
+*   Donot log sensitive information(also from exception)
+*   Avoid exposing constructors of sensitive classes.
+*   Avoid creating unnecessary objects
+*   Return empty arrays or collections instead of null
+*   In public classes use getters , not fields.
+*   Use enums instead of fixed constants.
+*   Valid Junit test cases should be written for both positive and negative test cases.
 
 
   
