@@ -354,6 +354,9 @@ Hibernate interview questions:
 
 http://www.journaldev.com/3633/hibernate-interview-questions-and-answers
 
+https://www.journaldev.com/2882/hibernate-tutorial-for-beginners
+
+
 http://stackoverflow.com/questions/14411860/why-use-only-one-sessionfactory-object-per-application
 
 https://docs.jboss.org/hibernate/orm/3.5/api/org/hibernate/Session.html
