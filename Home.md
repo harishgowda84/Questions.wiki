@@ -398,6 +398,8 @@ https://stackoverflow.com/questions/10664182/what-is-the-difference-between-jdk-
 
 http://javabeat.net/life-cycle-management-of-a-spring-bean/
 
+https://dzone.com/articles/an-interview-question-on-spring-singletons
+
 http://stackoverflow.com/questions/9862127/what-is-the-difference-between-beanpostprocessor-and-init-destroy-method-in-spri
 
 http://stackoverflow.com/questions/19414734/understanding-spring-autowired-usage
