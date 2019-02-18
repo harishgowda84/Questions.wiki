@@ -14,146 +14,156 @@ http://www.ibm.com/support/knowledgecenter/SSYKE2_7.0.0/com.ibm.java.lnx.70.doc/
 
 4)what is static variable in java?
 
-* http://www.guru99.com/java-static-variable-methods.html
+ http://www.guru99.com/java-static-variable-methods.html
 
-* http://www.javatpoint.com/static-keyword-in-java
+ http://www.javatpoint.com/static-keyword-in-java
 
-* http://stackoverflow.com/questions/2671496/java-when-to-use-static-methods
+ http://stackoverflow.com/questions/2671496/java-when-to-use-static-methods
 
-http://javarevisited.blogspot.in/2012/03/finalize-method-in-java-tutorial.html
+5)Finalize in Java
+ 
+ http://javarevisited.blogspot.in/2012/03/finalize-method-in-java-tutorial.html
 
-5)Java pass by value
+6)Java pass by value
 
 http://stackoverflow.com/questions/40480/is-java-pass-by-reference-or-pass-by-value?rq=1
 
-6)Method overloading
+7)Method overloading
 
-* http://www.javatpoint.com/method-overloading-in-java
+  http://www.javatpoint.com/method-overloading-in-java
 
-* http://javarevisited.blogspot.in/2011/12/method-overloading-vs-method-overriding.html#ixzz3TbRYYM5z
+  http://javarevisited.blogspot.in/2011/12/method-overloading-vs-method-overriding.html#ixzz3TbRYYM5z
 
-* http://www.java67.com/2015/08/top-10-method-overloading-overriding-interview-questions-answers-java.html
+  http://www.java67.com/2015/08/top-10-method-overloading-overriding-interview-questions-answers-java.html
 
 
-7)Constructor
+8)Constructor
 
 http://www.javatpoint.com/constructor
 
-8)Cloning in java
+9)Cloning in java
 
 http://howtodoinjava.com/core-java/cloning/a-guide-to-object-cloning-in-java/
 
-9)This keyword in java
+10)This keyword in java
 
 http://www.javatpoint.com/this-keyword
 
-10)Inheritance in java
+11)Inheritance in java
 
 http://www.javatpoint.com/inheritance-in-java
 
 http://javarevisited.blogspot.in/2012/10/what-is-inheritance-in-java-and-oops-programming.html
 
-3)Polymorphism:
+12)Polymorphism:
 
-* http://howtodoinjava.com/object-oriented/what-is-polymorphism-in-java/
+  http://howtodoinjava.com/object-oriented/what-is-polymorphism-in-java/
 
-* http://javarevisited.blogspot.in/2011/08/what-is-polymorphism-in-java-example.html
+  http://javarevisited.blogspot.in/2011/08/what-is-polymorphism-in-java-example.html
 
-* http://stackoverflow.com/questions/1031273/what-is-polymorphism-what-is-it-for-and-how-is-it-used
-
-
-
-11)Abstraction in java
-
-* http://stackoverflow.com/questions/11965929/abstraction-vs-encapsulation-in-java
-* http://javarevisited.blogspot.in/2010/10/abstraction-in-java.html
-* http://www.tonymarston.co.uk/php-mysql/abstraction.txt
-
-12)Interface vs Abstraction
-
-* http://www.javatpoint.com/difference-between-abstract-class-and-interface
-
-* http://stackoverflow.com/questions/479142/when-to-use-an-interface-instead-of-an-abstract-class-and-vice-versa
-
-* http://www.tonymarston.co.uk/php-mysql/abstraction.txt
+  http://stackoverflow.com/questions/1031273/what-is-polymorphism-what-is-it-for-and-how-is-it-used
 
 
-14)Encapsulation:
+
+13)Abstraction in java
+
+ http://stackoverflow.com/questions/11965929/abstraction-vs-encapsulation-in-java
+ 
+ http://javarevisited.blogspot.in/2010/10/abstraction-in-java.html
+ 
+ http://www.tonymarston.co.uk/php-mysql/abstraction.txt
+
+14)Interface vs Abstraction
+
+  http://www.javatpoint.com/difference-between-abstract-class-and-interface
+
+  http://stackoverflow.com/questions/479142/when-to-use-an-interface-instead-of-an-abstract-class-and-vice-versa
+
+  http://www.tonymarston.co.uk/php-mysql/abstraction.txt
+
+
+15)Encapsulation:
 
 http://javarevisited.blogspot.in/2012/03/what-is-encapsulation-in-java-and-oops.html
 
-15)Composition
+16)Composition
 
-* http://www.javaworld.com/article/2076814/core-java/inheritance-versus-composition--which-one-should-you-choose-.html
-* http://stackoverflow.com/questions/49002/prefer-composition-over-inheritance?noredirect=1&lq=1
+  http://www.javaworld.com/article/2076814/core-java/inheritance-versus-composition--which-one-should-you-choose-.html
+  
+  http://stackoverflow.com/questions/49002/prefer-composition-over-inheritance?noredirect=1&lq=1
 
 
-16)When to use inheritance and when to use composition
+17)When to use inheritance and when to use composition
 
-* http://javarevisited.blogspot.in/2013/06/why-favor-composition-over-inheritance-java-oops-design.html
-* http://www.journaldev.com/12086/composition-vs-inheritance
-* http://stackoverflow.com/questions/734891/aggregation-versus-composition?noredirect=1&lq=1
+  http://javarevisited.blogspot.in/2013/06/why-favor-composition-over-inheritance-java-oops-design.html
 
-16)Design principles in java
+  http://www.journaldev.com/12086/composition-vs-inheritance
+
+  http://stackoverflow.com/questions/734891/aggregation-versus-composition?noredirect=1&lq=1
+
+18)Design principles in java
 
 http://javarevisited.blogspot.in/2012/03/10-object-oriented-design-principles.html
 
-17)Access modifiers in java
+19)Access modifiers in java
 
 http://www.journaldev.com/2345/java-access-modifiers
 
 
 
-Inner classes
+20)Inner classes
 
 http://stackoverflow.com/questions/70324/java-inner-class-and-static-nested-class
 
 
-Generics:
+21)Generics:
 
-* https://docs.oracle.com/javase/tutorial/java/generics/why.html
-* https://docs.oracle.com/javase/tutorial/java/generics/nonReifiableVarargsType.html
-* https://stackoverflow.com/questions/3486689/java-bounded-wildcards-or-bounded-type-parameter
-* http://docs.oracle.com/javase/7/docs/technotes/guides/language/non-reifiable-varargs.html
+  https://docs.oracle.com/javase/tutorial/java/generics/why.html
+
+  https://docs.oracle.com/javase/tutorial/java/generics/nonReifiableVarargsType.html
+
+  https://stackoverflow.com/questions/3486689/java-bounded-wildcards-or-bounded-type-parameter
+
+  http://docs.oracle.com/javase/7/docs/technotes/guides/language/non-reifiable-varargs.html
 
 
-Immutable class:
+22)Immutable class:
 
-http://howtodoinjava.com/core-java/related-concepts/how-to-make-a-java-class-immutable/
+  http://howtodoinjava.com/core-java/related-concepts/how-to-make-a-java-class-immutable/
 
- why class should be made final
+23) why class should be made final
 
 https://stackoverflow.com/questions/12306651/why-would-one-declare-an-immutable-class-final-in-java
 
-why fields should be made private
+24) why fields should be made private
 
 https://stackoverflow.com/questions/28410386/in-immutable-class-why-fields-are-marked-as-private
 
 
 
 
-Serialization in java:
+25)Serialization in java:
 
-* http://stackoverflow.com/questions/2232759/what-is-the-purpose-of-serialization-in-java
-* http://stackoverflow.com/questions/894491/why-and-how-is-serialization-used-in-java-web-applications
-* http://stackoverflow.com/questions/285793/what-is-a-serialversionuid-and-why-should-i-use-it
+  http://stackoverflow.com/questions/2232759/what-is-the-purpose-of-serialization-in-java
+
+  http://stackoverflow.com/questions/894491/why-and-how-is-serialization-used-in-java-web-applications
+
+  http://stackoverflow.com/questions/285793/what-is-a-serialversionuid-and-why-should-i-use-it
 
 
-18)Final keyword in java
+26)Final keyword in java
 
-* http://stackoverflow.com/questions/15655012/how-final-keyword-works
-* http://javarevisited.blogspot.in/2011/12/final-variable-method-class-java.html
+  http://stackoverflow.com/questions/15655012/how-final-keyword-works
+  
+  http://javarevisited.blogspot.in/2011/12/final-variable-method-class-java.html
 
-19)Enums in java
+27)Enums in java
 
 http://javarevisited.blogspot.in/2011/08/enum-in-java-example-tutorial.html
 
 https://stackoverflow.com/questions/4709175/what-are-enums-and-why-are-they-useful
-
  
-
-
-20)Exceptions in java
+28)Exceptions in java
 
 http://javarevisited.blogspot.in/2011/12/checked-vs-unchecked-exception-in-java.html
 
@@ -163,7 +173,7 @@ https://stackoverflow.com/questions/11589302/why-is-throws-exception-necessary-w
 
 http://stackoverflow.com/questions/3162760/differences-between-runtime-checked-unchecked-error-exception/27763869#27763869
 
-Garbage collection:
+29)Garbage collection:
 
 http://www.journaldev.com/2856/java-jvm-memory-model-memory-management-in-java 
 
@@ -173,14 +183,12 @@ http://stackoverflow.com/questions/27578/when-to-choose-checked-and-unchecked-ex
 
 https://docs.oracle.com/javase/tutorial/essential/exceptions/runtime.html
 
-Java 8:
+30)Java 8:
 
 http://www.journaldev.com/2389/java-8-features-with-examples
 
 
-
-
-Collections:
+31)Collections:
 
 1)Benefits of collection
 
