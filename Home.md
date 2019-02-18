@@ -142,6 +142,7 @@ https://stackoverflow.com/questions/4709175/what-are-enums-and-why-are-they-usef
 
 
 20)Exceptions in java
+
 http://javarevisited.blogspot.in/2011/12/checked-vs-unchecked-exception-in-java.html
 
 https://docs.oracle.com/javase/tutorial/essential/exceptions/runtime.html
@@ -152,11 +153,7 @@ http://stackoverflow.com/questions/3162760/differences-between-runtime-checked-u
 
 Garbage collection:
 
-http://www.journaldev.com/2856/java-jvm-memory-model-memory-management-in-java
-
-
-
- 
+http://www.journaldev.com/2856/java-jvm-memory-model-memory-management-in-java 
 
 http://stackoverflow.com/questions/1457863/what-causes-and-what-are-the-differences-between-noclassdeffounderror-and-classn
 
@@ -174,39 +171,54 @@ http://www.journaldev.com/2389/java-8-features-with-examples
 Collections:
 
 1)Benefits of collection
+
 https://docs.oracle.com/javase/tutorial/collections/intro/
 
 2)Equals method in java
+
 http://stackoverflow.com/questions/15175109/why-do-we-have-to-override-the-equals-method-in-java
 
 3)hashcode method in java
 
+
 http://howtodoinjava.com/core-java/basics/working-with-hashcode-and-equals-methods-in-java/
+
 http://stackoverflow.com/questions/3563847/what-is-the-use-of-hashcode-in-java
+
 http://stackoverflow.com/questions/14608683/java-what-happens-if-hashcode-is-not-overriden
 
+
 ArrayList:
+
 4)Diff between array and arrayList
 
 http://www.java67.com/2015/06/20-java-arraylist-interview-questions.html
 
 http://javahungry.blogspot.com/2015/03/difference-between-array-and-arraylist-in-java-example.html
+
 5)Default size 
+
 http://stackoverflow.com/questions/34250207/in-java-8-why-is-the-default-capacity-of-arraylist-now-zero
 
 6)Internal implementation
+
 https://www.quora.com/How-does-Arraylist-in-java-internally-implemented-Is-it-change-its-size-to-double-Then-Why-double
 
 
 7)Performance of ArrayList+ LinkedList
+
 http://stackoverflow.com/questions/5846183/arraylist-vs-linkedlist
+
 https://www.javacodegeeks.com/2011/04/simple-big-o-notation-post.html
+
 http://javahungry.blogspot.com/2015/04/difference-between-arraylist-and-linkedlist-in-java-example.html
+
 http://stackoverflow.com/questions/2986296/what-are-the-differences-between-arraylist-and-vector
 
 LinkedList:
 
 http://stackoverflow.com/questions/19050211/why-linkedlist-doesnt-have-initialcapacity-in-java
+
 http://www.java-redefined.com/2013/08/java-collections-internal-working.html
 
 http://www.java-redefined.com/2013/08/java-collections-internal-working.html
@@ -214,13 +226,16 @@ http://www.java-redefined.com/2013/08/java-collections-internal-working.html
 
 
 How does hashmap works in java
+
 http://javarevisited.blogspot.in/2011/02/how-hashmap-works-in-java.html
+
 http://stackoverflow.com/questions/19738977/how-is-the-internal-implementation-of-linkedhashmap-different-from-hashmap-imple
 
 
 https://www.quora.com/How-is-Hashmap-in-Java-implemented-internally-What-are-the-pros-and-cons-to-use-it-What-are-the-complexities-it-provides-for-insert-delete-and-lookup
 
 Sorting hashmap
+
 http://javarevisited.blogspot.in/2012/12/how-to-sort-hashmap-java-by-key-and-value.html
 
 http://javarevisited.blogspot.in/2013/02/concurrenthashmap-in-java-example-tutorial-working.html
@@ -229,26 +244,33 @@ http://howtodoinjava.com/best-practices/java-exception-handling-best-practices/
 
 
 HashSet:
+
 http://javahungry.blogspot.com/2015/06/difference-between-hashset-and-hashmap-in-java-with-example.html
 
 LinkedHashSet:
+
 http://javaconceptoftheday.com/how-linkedhashset-works-internally-in-java/
 
 
 Best implementation of hashcode
+
 http://stackoverflow.com/questions/113511/best-implementation-for-hashcode-method?rq=1
 
 
 New features in Java 5
+
 http://docs.oracle.com/javase/1.5.0/docs/relnotes/features.html#annotations
 
 New features in Java 6
+
 http://docs.oracle.com/javase/6/docs/technotes/guides/collections/changes6.html
 
 New features in Java 7
+
 http://docs.oracle.com/javase/7/docs/technotes/guides/language/enhancements.html#javase7
 
 New features in Java 8
+
 http://www.javatpoint.com/New-features-in-java
 
 http://winterbe.com/posts/2014/07/31/java8-stream-tutorial-examples/
@@ -267,13 +289,15 @@ http://www.journaldev.com/1763/template-method-design-pattern-in-java
 
 http://stackoverflow.com/questions/35559360/template-design-pattern-in-jdk-could-not-find-a-method-defining-set-of-methods
 
-f4c97958
+
 
 Real time example:
+
 http://stackoverflow.com/questions/1673841/examples-of-gof-design-patterns-in-javas-core-libraries
 
 
 http://www.oodesign.com/proxy-pattern.html
+
 http://www.journaldev.com/1572/proxy-design-pattern
 
 
@@ -488,5 +512,12 @@ http://stackoverflow.com/questions/2902706/modelmap-usage-in-spring
 Accessing static resources
 
 https://www.mkyong.com/spring-mvc/spring-mvc-how-to-include-js-or-css-files-in-a-jsp-page/
+
+
+
+
+
+
+
 
 
