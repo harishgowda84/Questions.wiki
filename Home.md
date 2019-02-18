@@ -1,4 +1,4 @@
-Basic List of questions:
+## **Basic List of questions:**
 
 1)What is the difference between JDK,JRE,JVM?
 
@@ -15,9 +15,10 @@ http://www.ibm.com/support/knowledgecenter/SSYKE2_7.0.0/com.ibm.java.lnx.70.doc/
 4)what is static variable in java?
 
 * http://www.guru99.com/java-static-variable-methods.html
-* http://www.javatpoint.com/static-keyword-in-java
-* http://stackoverflow.com/questions/2671496/java-when-to-use-static-methods
 
+* http://www.javatpoint.com/static-keyword-in-java
+
+* http://stackoverflow.com/questions/2671496/java-when-to-use-static-methods
 
 http://javarevisited.blogspot.in/2012/03/finalize-method-in-java-tutorial.html
 
@@ -28,17 +29,22 @@ http://stackoverflow.com/questions/40480/is-java-pass-by-reference-or-pass-by-va
 6)Method overloading
 
 * http://www.javatpoint.com/method-overloading-in-java
+
 * http://javarevisited.blogspot.in/2011/12/method-overloading-vs-method-overriding.html#ixzz3TbRYYM5z
+
 * http://www.java67.com/2015/08/top-10-method-overloading-overriding-interview-questions-answers-java.html
 
 
 7)Constructor
+
 http://www.javatpoint.com/constructor
 
 8)Cloning in java
+
 http://howtodoinjava.com/core-java/cloning/a-guide-to-object-cloning-in-java/
 
 9)This keyword in java
+
 http://www.javatpoint.com/this-keyword
 
 10)Inheritance in java
@@ -50,7 +56,9 @@ http://javarevisited.blogspot.in/2012/10/what-is-inheritance-in-java-and-oops-pr
 3)Polymorphism:
 
 * http://howtodoinjava.com/object-oriented/what-is-polymorphism-in-java/
+
 * http://javarevisited.blogspot.in/2011/08/what-is-polymorphism-in-java-example.html
+
 * http://stackoverflow.com/questions/1031273/what-is-polymorphism-what-is-it-for-and-how-is-it-used
 
 
@@ -64,7 +72,9 @@ http://javarevisited.blogspot.in/2012/10/what-is-inheritance-in-java-and-oops-pr
 12)Interface vs Abstraction
 
 * http://www.javatpoint.com/difference-between-abstract-class-and-interface
+
 * http://stackoverflow.com/questions/479142/when-to-use-an-interface-instead-of-an-abstract-class-and-vice-versa
+
 * http://www.tonymarston.co.uk/php-mysql/abstraction.txt
 
 
@@ -85,11 +95,13 @@ http://javarevisited.blogspot.in/2012/03/what-is-encapsulation-in-java-and-oops.
 * http://stackoverflow.com/questions/734891/aggregation-versus-composition?noredirect=1&lq=1
 
 16)Design principles in java
+
 http://javarevisited.blogspot.in/2012/03/10-object-oriented-design-principles.html
 
 17)Access modifiers in java
+
 http://www.journaldev.com/2345/java-access-modifiers
-Read scjp 1.6
+
 
 
 Inner classes
