@@ -167,6 +167,8 @@ https://stackoverflow.com/questions/4709175/what-are-enums-and-why-are-they-usef
 
 http://javarevisited.blogspot.in/2011/12/checked-vs-unchecked-exception-in-java.html
 
+https://howtodoinjava.com/best-practices/java-exception-handling-best-practices/
+
 https://docs.oracle.com/javase/tutorial/essential/exceptions/runtime.html
 
 https://stackoverflow.com/questions/11589302/why-is-throws-exception-necessary-when-calling-a-function
