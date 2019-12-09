@@ -21,6 +21,111 @@ Nullam tempor dapibus tellus, pellentesque facilisis felis. Vestibulum sed preti
 
 
 
+//define
+var num=100;
+console.log(num);
+
+//update
+num=200;
+console.log(num);
+
+//redefine
+var num='hello';
+console.log(num);
+
+//For var we can define,update and redefine
+
+
+
+//LET
+
+//define
+let sides=5;
+console.log(sides);
+
+//update
+sides=10;
+console.log(sides);
+
+//redefine
+
+//let sides=15;
+//console.log(sides);
+
+//Uncaught SyntaxError: Identifier 'sides' has already been declared
+
+//CONST
+
+//define
+const STATUS = 'OPEN';
+console.log(STATUS);
+
+//update
+//STATUS='CLOSED';
+//console.log(STATUS);
+
+//es6_var.js:42 Uncaught TypeError: Assignment to constant variable.at es6_var.js:42
+
+//redefine
+
+//const STATUS=1;
+//console.log(STATUS);
+
+//Uncaught SyntaxError: Identifier 'STATUS' has already been declared
+
+
+//var is function scoped
+//let,const is block scoped
+
+//var is globally scoped
+
+var m=100;
+
+
+console.log(window.m);
+
+
+//var is function scoped
+
+function check(){
+    var test='hello';
+}
+//console.log(test);
+
+//var can lead to bugs
+
+var fruit='orange';
+
+if(true){
+    var fruit='mango';
+}
+console.log(fruit);
+
+//let is not globally scoped
+
+let x=20;
+const z=30;
+console.log(window.x);
+console.log(window.z);
+
+//let is function scoped
+
+let season= 'winter';
+
+function weather(){
+    let season='summer';
+}
+
+console.log(season);
+
+//let is block scoped
+
+let language='java';
+
+if(true){
+    let language='net';
+}
+console.log(language);
 
 
 
