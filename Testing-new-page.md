@@ -180,7 +180,36 @@ if(true){
 console.log(TREES);
 
 
+//Hoisting of var
 
+console.log(colors);
+var colors=['blue','pink'];
+
+//If we try to access variable before declaration, it will
+//be undefined 
+
+
+//Hoisting of let
+
+console.log(content);
+let content='this is a content';
+
+// If we try to access let variables before
+//declaration it will give reference error as below
+
+//Uncaught ReferenceError: Cannot access 'content' before initialization
+
+//Hoisting of const
+
+
+console.log(BIRD);
+const BIRD='sparrow';
+
+// If we try to access const variables before
+//declaration it will give reference error as below
+
+
+//es6_var.js:162 Uncaught ReferenceError: Cannot access 'BIRD' before initialization
 
 
 //test
