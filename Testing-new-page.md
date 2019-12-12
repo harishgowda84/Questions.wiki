@@ -96,6 +96,7 @@ console.log(window.m);
 //var is function scoped
 Variables declared within the function can be used within it.
 It cannot be used outside the function, hence it is called functionally scoped
+
 function check(){
     var test='hello';
 }
@@ -103,6 +104,8 @@ function check(){
 
 //var can lead to bugs
 
+var is not block scoped. Anything you mention in {} can be used outside of the function.
+This can led to bugs.
 
 var fruit='orange';
 
@@ -112,6 +115,7 @@ if(true){
 console.log(fruit);
 
 //let is not globally scoped
+Let is not globally scoped. If you try to access using window object it will be undefined.
 
 let x=20;
 const z=30;
@@ -119,6 +123,9 @@ console.log(window.x);
 console.log(window.z);
 
 //let is function scoped
+
+Just like var, by default let is function scoped.
+Anything you assign within function cannot be accessed outside
 
 let season= 'winter';
 
@@ -130,12 +137,49 @@ console.log(season);
 
 //let is block scoped
 
+Unlike var, let is block scoped. All variables declared within the block are not accessed outside.
+This will eliminate lot of bugs and help in debugging of code.
+
 let language='java';
 
 if(true){
     let language='net';
 }
 console.log(language);
+
+//const is not globally scoped
+
+const NO_OF_FLOORS =5
+
+console.log(NO_OF_FLOORS);
+
+//Let us try to access it globally
+
+console.log(window.NO_OF_FLOORS);
+
+//It is undefined
+
+//const is function scoped
+
+const COINS =10;
+
+function checkCoins(){
+    const COINS=20;
+}
+
+console.log(COINS);
+
+// const is block scoped
+
+const TREES= 12;
+
+if(true){
+    const TREES=15;
+}
+
+console.log(TREES);
+
+
 
 
 
