@@ -19,6 +19,10 @@ Nullam tempor dapibus tellus, pellentesque facilisis felis. Vestibulum sed preti
 
 //test
 
+ECMAScript is scripting language specification maintained by ECMA International.
+Javascript is a implementaion of ECMAScript
+
+In 2015, it came up with new features which we will discuss here.
 
 
 //define
@@ -75,24 +79,30 @@ console.log(STATUS);
 
 
 //var is function scoped
+
 //let,const is block scoped
 
 //var is globally scoped
 
 var m=100;
 
+We can access it throughout the program.
+
+Let us check if it is globally accessed by using window object.
 
 console.log(window.m);
 
 
 //var is function scoped
-
+Variables declared within the function can be used within it.
+It cannot be used outside the function, hence it is called functionally scoped
 function check(){
     var test='hello';
 }
 //console.log(test);
 
 //var can lead to bugs
+
 
 var fruit='orange';
 
