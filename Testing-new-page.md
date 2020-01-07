@@ -23,6 +23,38 @@ Nullam tempor dapibus tellus, pellentesque facilisis felis. Vestibulum sed preti
 
 
 
+//Template literals
+
+let firstName = 'Tim';
+let lastName = 'Jones';
+
+console.log(firstName + ' '+lastName);
+
+console.log(`My name is ${firstName} ${lastName}`);
+
+//New String methods
+
+let message ='Hello World ';
+console.log(message.startsWith('World',6));
+
+console.log(message.endsWith('Hello',5));
+
+console.log(message.repeat(2));
+
+let fullName =getName`My name is ${firstName} ${lastName}`;
+
+
+function getName(fullName,...args){
+   
+    let updatedText= fullName.map( (item,index) => {        
+        return `${item}${args[index] || ""} `;
+    });
+    console.log(updatedText.join(""));
+
+}
+
+
+
 
 
 
