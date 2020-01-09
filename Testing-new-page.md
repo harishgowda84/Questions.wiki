@@ -102,12 +102,55 @@ console.log(firstName + ' '+lastName);
 
 console.log(`My name is ${firstName} ${lastName}`);
 
+
+//Template literals with html
+
+/*
+Template literals can be used by adding dynamic content 
+to the html. This improves code readability.
+
+Let's take a example
+
+We have below
+<div id="result"></div> in html
+
+*/
+
+const person = {
+  name:'Jim',
+  age:20,
+  hobbies :["singing","reading","swimming"]
+}
+
+let result = document.getElementById("result");
+
+result.innerHTML= `
+Person name:<h2>${person.name}</h2>
+Person age:<h2>${person.age}</h2>
+`;
+
+/*
+In above example. we can use tags with expressions
+and present content in multline without using any special
+characters.
+*/
+
 //Nested template literals
 
 /*
+We can nest template literals within each other
+Continuing with above example.
+Let' say we want to list all hobbies in a list
 */
 
-//Template literals with html
+result.innerHTML= `
+Person name:<h2>${person.name}</h2>
+Person age:<h2>${person.age}</h2>
+Hobbies are:
+<ul>${person.hobbies.map( item =>  {
+  return `<li>${item}</li>`
+}).join("")}</ul>
+`;
 
 
 //New String methods
@@ -168,7 +211,6 @@ function getName(fullName,...args){
 
     console.log(updatedText.join(""));
 }
-
 
 
 
