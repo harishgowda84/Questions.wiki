@@ -23,7 +23,77 @@ Nullam tempor dapibus tellus, pellentesque facilisis felis. Vestibulum sed preti
 
 
 
+
+
 //Template literals
+
+//What is template literals?
+//Template literals are string literals that allow embedded
+//expression inside it
+
+/*
+How to define template literals?
+Template literals are defined by back ticks.
+It appears above your TAB key or below ESC key.
+Traditionally string literals are defined by single quotes or double 
+quotes, but for template literals it is different.
+
+Here give example of traditional strings and template literals
+
+*/
+
+const health ='I am fine';
+
+console.log(health);
+
+const urgent= `Call doctor`;
+
+console.log(urgent);
+
+
+/*
+Multiline strings.
+To create a multiline string we need to add new line characters.
+But with template literals we can simply enter in new line without mentioning
+any new line characters
+Traditionally we add new line characters as shown in below example
+*/
+
+
+
+/* const weather= 'It is raining heavily here.\n Please be careful';
+console.log(weather); */
+
+/*
+
+With template literals we can simply add back ticks
+and enter content in new line
+*/ 
+const weather= `It is raining heavily here.
+
+
+ Please be careful`;
+console.log(weather);
+
+/*
+
+Embedded expression interpolation
+
+We can add expression within the template literal using ${}
+Let's say we want to add numbers 
+
+
+*/
+let a =10;
+let b=20;
+
+console.log(`Addition is ${a+b}`);
+
+/*
+Similarly we can use expressions to concatenate string as shown below
+
+*/
+
 
 let firstName = 'Tim';
 let lastName = 'Jones';
@@ -32,26 +102,78 @@ console.log(firstName + ' '+lastName);
 
 console.log(`My name is ${firstName} ${lastName}`);
 
+//Nested template literals
+
+/*
+*/
+
+//Template literals with html
+
+
 //New String methods
 
 let message ='Hello World ';
 console.log(message.startsWith('World',6));
-
 console.log(message.endsWith('Hello',5));
-
 console.log(message.repeat(2));
 
-let fullName =getName`My name is ${firstName} ${lastName}`;
+//Tagged Template literals
 
+/*
+
+Template literals which contains string and expression can be separated
+to perform operartions.
+To do this, we need to pass template literals 
+to function as arguments.
+
+Calling function with template literals is unique
+functionname'template literals'
+
+Here we donot enclose template literals within closed brackets
+
+First argument of function contains array of string.
+
+Second argument( we can use rest operator here) contains all the embedded 
+expressions
+
+Below function takes numbers in template literals from second
+arguments and calculates the sum of the number using reduce function
+
+
+
+*/
+
+function printNumbers(strings,...args){
+  console.log(strings);
+  console.log(args);
+  
+  let total = args.reduce((acc,curr) => {
+    acc+=curr;
+    return acc;
+  },0);
+
+  console.log(total);
+}
+let num1=10;
+let num2=20;
+printNumbers`Numbers sent are ${num1} ${num2}`;
+
+let fullName =getName`My name is ${firstName} ${lastName}`;
 
 function getName(fullName,...args){
    
     let updatedText= fullName.map( (item,index) => {        
         return `${item}${args[index] || ""} `;
     });
-    console.log(updatedText.join(""));
 
+    console.log(updatedText.join(""));
 }
+
+
+
+
+
+
 
 
 
