@@ -226,4 +226,118 @@ function getName(fullName,...args){
 
 
 
-Integer neque velit, gravida a molestie sed, euismod ultrices diam. Donec eget mi quis lectus elementum vulputate vitae id felis. Cras non urna magna. Sed ac mi vel erat maximus vestibulum ut at justo. In rhoncus sem accumsan mi fringilla suscipit. Sed at felis at odio rhoncus posuere. Ut quis interdum turpis. Nulla facilisi. Nulla elementum, nisl ut porta varius, leo nisl aliquam leo, sit amet viverra ligula odio eget nulla. Aenean eu ante in arcu lobortis scelerisque. Aliquam neque libero, tempor non nibh quis, dapibus cursus nunc. Etiam eleifend varius felis eu mattis.
+Integer neque velit, gravida a molestie sed, euismod ultrices diam. Donec eget mi quis lectus elementum vulputate vitae id felis. Cras non urna magna. Sed ac mi vel erat maximus vestibulum ut at justo. In rhoncus sem accumsan mi fringilla suscipit. Sed at felis at odio rhoncus posuere. Ut quis interdum turpis. Nulla facilisi. Nulla elementum, nisl ut porta 
+//
+
+
+/*
+Array.of method is used for creating Array instance
+from the number of arguments which are passed.
+
+Below is the traditional way of creating arrays
+*/
+
+const veg =['tomato','potatoes'];
+
+/*
+In the below example we create array by just passing
+arguments
+*/
+const veges = Array.of('tomato','potatoes');
+
+console.log(veg);
+console.log(veges);
+
+/*
+Diffenence between creating array using Array.of and Array
+constructor
+
+Using Array constructor, specifying single number argument
+will create empty array with length equal to single number of 
+arguments
+
+Using the same argument with Array.of with create a single
+element in the array with length 1
+*/
+
+let emptyArray = new Array(10);
+console.log(emptyArray);
+
+let e = Array.of(10);
+console.log(e);
+
+
+/*
+Some more examples for number.strings,boolean
+and objects
+*/
+
+console.log(Array.of(1,2,3,4,5));
+console.log(Array.of('Apple','Banana','Orange'));
+console.log(Array.of(null,null,null));
+console.log(Array.of(undefined,undefined,undefined));
+console.log(Array.of(true,false,true));
+console.log(Array.of(
+  {name:'Jim',age:12},
+  {name:'Tom',age:35})
+);
+
+/*
+Array.from can be used to create array objects but it takes
+an additional argument called map function.
+
+First agument takes array like objects or objects which are iterable
+
+This map function can be used to iterate through all the elements 
+in the array to perform business logic.
+
+In the below example we can split the string into array.
+Before inserting elements into the array, map function converts
+each element into uppercase character.
+
+Using this strategy we can perform action on the source
+before pushing elements into the final array we want.
+
+*/
+
+let name= Array.from('harish', function(item){
+  item= item.toUpperCase();
+  return item;
+});
+
+console.log(name);
+
+/*
+Array.from method can be used with nodelist which is iterable.
+It can be converted into array using Array.from
+
+ <p class="content">This is text</p>
+   <p class="para">Paragraph</p>
+*/
+
+let data = document.querySelectorAll("p");
+
+console.log(data);
+
+let updatedData = Array.from(data);
+
+console.log(updatedData);
+
+/*
+Using Array.from we have converted Nodelist to an array.
+Now we can apply array methods on it which was not possible
+using nodelist
+*/
+
+
+let paraContent = updatedData.map(item => {
+    item = item.textContent;
+    return item;
+});
+
+console.log(paraContent);
+
+
+
+//
+varius, leo nisl aliquam leo, sit amet viverra ligula odio eget nulla. Aenean eu ante in arcu lobortis scelerisque. Aliquam neque libero, tempor non nibh quis, dapibus cursus nunc. Etiam eleifend varius felis eu mattis.
