@@ -23,321 +23,245 @@ Nullam tempor dapibus tellus, pellentesque facilisis felis. Vestibulum sed preti
 
 
 
-
-
-//Template literals
-
-//What is template literals?
-//Template literals are string literals that allow embedded
-//expression inside it
-
-/*
-How to define template literals?
-Template literals are defined by back ticks.
-It appears above your TAB key or below ESC key.
-Traditionally string literals are defined by single quotes or double 
-quotes, but for template literals it is different.
-
-Here give example of traditional strings and template literals
-
-*/
-
-const health ='I am fine';
-
-console.log(health);
-
-const urgent= `Call doctor`;
-
-console.log(urgent);
-
-
-/*
-Multiline strings.
-To create a multiline string we need to add new line characters.
-But with template literals we can simply enter in new line without mentioning
-any new line characters
-Traditionally we add new line characters as shown in below example
-*/
-
-
-
-/* const weather= 'It is raining heavily here.\n Please be careful';
-console.log(weather); */
-
 /*
 
-With template literals we can simply add back ticks
-and enter content in new line
-*/ 
-const weather= `It is raining heavily here.
+To understand how to access DOM elements, please refer this article.
+It gives introduction to DOM to how to access elements by id,class,tags
+querySelector and querySelectorAll
 
+To traverse a DOM first we need to understand the basics
 
- Please be careful`;
-console.log(weather);
+DOM is like a tree of node with document as the root with other node as
+children.
 
-/*
+Traversal happens from root node to various branches back and forth.
 
-Embedded expression interpolation
+We may need to traverse to changes styles, add elements, change attributes, 
+remove attributes etc
 
-We can add expression within the template literal using ${}
-Let's say we want to add numbers 
+In this tutorial you will learn basics of all nodes, how to traverse between them.
 
+Before moving forward we must understand basics of nodes
 
-*/
-let a =10;
-let b=20;
+Let's start with the root node itself
 
-console.log(`Addition is ${a+b}`);
+ROOT node:
 
-/*
-Similarly we can use expressions to concatenate string as shown below
+What is the root node?
+It is the top level node of the DOM. Document is the root node.
+Document belongs to window object.
 
-*/
+Consider below html add html here
 
-
-let firstName = 'Tim';
-let lastName = 'Jones';
-
-console.log(firstName + ' '+lastName);
-
-console.log(`My name is ${firstName} ${lastName}`);
-
-
-//Template literals with html
-
-/*
-Template literals can be used by adding dynamic content 
-to the html. This improves code readability.
-
-Let's take a example
-
-We have below
-<div id="result"></div> in html
-
-*/
-
-const person = {
-  name:'Jim',
-  age:20,
-  hobbies :["singing","reading","swimming"]
-}
-
-let result = document.getElementById("result");
-
-result.innerHTML= `
-Person name:<h2>${person.name}</h2>
-Person age:<h2>${person.age}</h2>
-`;
-
-/*
-In above example. we can use tags with expressions
-and present content in multline without using any special
-characters.
-*/
-
-//Nested template literals
-
-/*
-We can nest template literals within each other
-Continuing with above example.
-Let' say we want to list all hobbies in a list
-*/
-
-result.innerHTML= `
-Person name:<h2>${person.name}</h2>
-Person age:<h2>${person.age}</h2>
-Hobbies are:
-<ul>${person.hobbies.map( item =>  {
-  return `<li>${item}</li>`
-}).join("")}</ul>
-`;
-
-
-//New String methods
-
-let message ='Hello World ';
-console.log(message.startsWith('World',6));
-console.log(message.endsWith('Hello',5));
-console.log(message.repeat(2));
-
-//Tagged Template literals
-
-/*
-
-Template literals which contains string and expression can be separated
-to perform operartions.
-To do this, we need to pass template literals 
-to function as arguments.
-
-Calling function with template literals is unique
-functionname'template literals'
-
-Here we donot enclose template literals within closed brackets
-
-First argument of function contains array of string.
-
-Second argument( we can use rest operator here) contains all the embedded 
-expressions
-
-Below function takes numbers in template literals from second
-arguments and calculates the sum of the number using reduce function
-
-
-
-*/
-
-function printNumbers(strings,...args){
-  console.log(strings);
-  console.log(args);
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="ie=edge">
+    <title>Document</title>
   
-  let total = args.reduce((acc,curr) => {
-    acc+=curr;
-    return acc;
-  },0);
+</head>
+<body>
 
-  console.log(total);
-}
-let num1=10;
-let num2=20;
-printNumbers`Numbers sent are ${num1} ${num2}`;
+    <p id="content">Fruit's website</p>
 
-let fullName =getName`My name is ${firstName} ${lastName}`;
+    <ul id="fruits">
+        <li class="item">Apple</li>
+        <li class="item">Orange</li>
+        <li class="item">Grapes</li>
+        <li class="item">Mango</li>
+    </ul>
+    
+    <script src="traversedom.js"></script>
+</body>
+</html>
+ 
+*/
 
-function getName(fullName,...args){
-   
-    let updatedText= fullName.map( (item,index) => {        
-        return `${item}${args[index] || ""} `;
-    });
-
-    console.log(updatedText.join(""));
-}
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-Integer neque velit, gravida a molestie sed, euismod ultrices diam. Donec eget mi quis lectus elementum vulputate vitae id felis. Cras non urna magna. Sed ac mi vel erat maximus vestibulum ut at justo. In rhoncus sem accumsan mi fringilla suscipit. Sed at felis at odio rhoncus posuere. Ut quis interdum turpis. Nulla facilisi. Nulla elementum, nisl ut porta 
-//
+console.log(document);
 
 
 /*
-Array.of method is used for creating Array instance
-from the number of arguments which are passed.
+  Document object itself has many properties as shown below
 
-Below is the traditional way of creating arrays
 */
 
-const veg =['tomato','potatoes'];
+console.log(document.documentElement);
+console.log(document.head);
+console.log(document.body);
+console.log(document.URL);
 
 /*
-In the below example we create array by just passing
-arguments
+  Having handle to document object operation helps you to manipulate the entire document or it's children
 */
-const veges = Array.of('tomato','potatoes');
 
-console.log(veg);
-console.log(veges);
+let p = document.querySelector(".item");
 
 /*
-Diffenence between creating array using Array.of and Array
-constructor
 
-Using Array constructor, specifying single number argument
-will create empty array with length equal to single number of 
-arguments
+Parent node: 
 
-Using the same argument with Array.of with create a single
-element in the array with length 1
+Parent node is node which is one level above others.
+
+To get parent node for a node using below properties
+
+Syntax is:
+
+node.parentNode
+node.parentElement
+
+Give some examples here with diagram across various levels.
+
+Comment nodes and text nodes cannot be parent of a node.
+Only element node can be a parent.
+
+
+*/
+console.log(p);
+console.log(p.parentNode);
+console.log(p.parentElement);
+
+/*
+Children Node
+
+Parent node can have many childrens. Children nodes are one level below
+the hierarchy
+
+We can use below properties to get childrens for a node
+
 */
 
-let emptyArray = new Array(10);
-console.log(emptyArray);
+let fruits = document.getElementById("fruits");
 
-let e = Array.of(10);
-console.log(e);
+console.log(fruits);
+
+console.log(fruits.childNodes);
+
+/*
+  childNodes will return all nodes including element ,comment and text
+  Since there exists a space between <ul> and <li> due to identation 
+  of the code, javascript consider them as text node and will include them
+  in the result
+
+  firstChild: This will return the first node. It can be a text node,
+  element node or comment node
+
+  Give examples with screenshot here
+
+  lastChild: This will return the last node. It can be a text,element or commment node
+
+
+
+  Give examples with screenshot
+
+  Above 3 properties of the node are used for node traversal of any type
+  It is not restricted to only element node.
+
+
+
+*/
+
+/*
+
+Most of the time we will be interested only in element nodes to DOM traversal
+Using childNodes,firstChild,lastChild is cumbersome as it does not give
+back only lement nodes
+
+To solve this problem we have 
+
+children property
+
+node.children
+
+This will return all children which are element nodes.
+
+We can traverse all elements to apply our logic
+
+
+*/
+
+console.log(fruits.children);
+
+/*
+
+firstChildElement
+
+To get first child which is element node we can use 
+
+node.firstChildElement
+Give examples with screenshot
+
+lastChildElement
+To get last child which is element node we can use 
+
+node.lastChildElement
+Give examples with screenshot
+
+*/
 
 
 /*
-Some more examples for number.strings,boolean
-and objects
+Sibling of any node are nodes which are in the same level of tree hierarchy.
+
+Generally all children of a parent can be considered as a parent.
+
+Siblings need not be of the same type.
+
+Element node can be sibling to a text node or comment node and vice versa
+
+Just like for children we had properties for traversal for any type of node
+we have property to get siblings of any type
+
+previousSibling:
+
+Syntax:
+
+node.previousSibling
+  This will return  previous sibling node(node which precedes) whether it is element,text or
+  comment node
+
+  Give example with screen shot
+
+nextSibling
+
+Syntax:
+
+node.nextSibling
+  This will return  next sibling node(node which follows) whether it is element,text or
+  comment node
+
+  Give example with screen shot
+
+
+previousElementSibling:
+
+Syntax:
+
+node.previousElementSibling
+  This will return  previous sibling element node(node which precedes)
+  Give example with screen shot
+
+nextElementSibling
+
+Syntax:
+
+node.nextElementSibling
+  This will return  next sibling element node(node which follows)
+  Give example with screen shot
+
+
+
+Summary:
+
+In this blog we covered what are different types of node,how to traverse
+node through root, parent , children and siblings
+
+
+
+
 */
 
-console.log(Array.of(1,2,3,4,5));
-console.log(Array.of('Apple','Banana','Orange'));
-console.log(Array.of(null,null,null));
-console.log(Array.of(undefined,undefined,undefined));
-console.log(Array.of(true,false,true));
-console.log(Array.of(
-  {name:'Jim',age:12},
-  {name:'Tom',age:35})
-);
-
-/*
-Array.from can be used to create array objects but it takes
-an additional argument called map function.
-
-First agument takes array like objects or objects which are iterable
-
-This map function can be used to iterate through all the elements 
-in the array to perform business logic.
-
-In the below example we can split the string into array.
-Before inserting elements into the array, map function converts
-each element into uppercase character.
-
-Using this strategy we can perform action on the source
-before pushing elements into the final array we want.
-
-*/
-
-let name= Array.from('harish', function(item){
-  item= item.toUpperCase();
-  return item;
-});
-
-console.log(name);
-
-/*
-Array.from method can be used with nodelist which is iterable.
-It can be converted into array using Array.from
-
- <p class="content">This is text</p>
-   <p class="para">Paragraph</p>
-*/
-
-let data = document.querySelectorAll("p");
-
-console.log(data);
-
-let updatedData = Array.from(data);
-
-console.log(updatedData);
-
-/*
-Using Array.from we have converted Nodelist to an array.
-Now we can apply array methods on it which was not possible
-using nodelist
-*/
 
 
-let paraContent = updatedData.map(item => {
-    item = item.textContent;
-    return item;
-});
-
-console.log(paraContent);
-
-
-
-//
 varius, leo nisl aliquam leo, sit amet viverra ligula odio eget nulla. Aenean eu ante in arcu lobortis scelerisque. Aliquam neque libero, tempor non nibh quis, dapibus cursus nunc. Etiam eleifend varius felis eu mattis.
