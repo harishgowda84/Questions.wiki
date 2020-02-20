@@ -375,6 +375,11 @@ http://stackoverflow.com/questions/209905/representational-state-transfer-rest-a
 
 http://howtodoinjava.com/spring/spring-restful/spring-restful-client-resttemplate-example/
 
+https://restfulapi.net/hateoas/
+
+https://stackoverflow.com/questions/6660019/restful-api-methods-head-options
+
+
 Difference between soap and rest:
 
 http://restfulapi.net/soap-vs-rest-apis/
