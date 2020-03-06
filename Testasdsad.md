@@ -143,7 +143,9 @@ let names = new Map([
 
 console.log(names.entries());
 
-
+for (const entry of names.entries()) {
+    console.log(entry);
+  }
 
 Difference between object and Map
 
